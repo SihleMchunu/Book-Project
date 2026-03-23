@@ -1,0 +1,42 @@
+﻿@model List<Book>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Genre</th>
+            <th>Description</th>
+            <th>Published Date</th>
+            <th>ISBN</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var obj in Model)
+        {
+            <tr>
+                <td>@obj.Id</td>
+                <td>@obj.Title</td>
+                <td>@obj.Author</td>
+                <td>@obj.Genre</td>
+                <td>@obj.Description</td>
+                <td>@obj.PublishedDate.ToString("yyyy-MM-dd")</td>
+                <td>@obj.ISBN</td>
+                <td>R @obj.Price.ToString("0.00")</td>
+
+
+				<td>
+					<a asp-controller="Book" asp-action="Edit" asp-route-id="@obj.Id" class="btn btn-warning">Edit</a>
+					<a asp-controller="Book" asp-action="Delete" asp-route-id="@obj.Id" class="btn btn-danger">Delete</a>
+				</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-controller="Book" asp-action="Create" class="btn btn-primary">
+    Create New Book
+</a>
+

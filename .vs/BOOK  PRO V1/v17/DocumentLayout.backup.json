@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\migrations\\20250625054148_seedbookdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\migrations\\20250625054148_seedbookdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|c:\\users\\sakhi\\source\\repos\\book  pro v1\\book  pro v1\\migrations\\20250625050925_addbookstblb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B245E78-6745-430C-A698-1E86E6F35C13}|BOOK  PRO V1\\BOOK  PRO V1.csproj|solutionrelative:book  pro v1\\migrations\\20250625050925_addbookstblb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\delete.cshtml",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Views\\Book\\delete.cshtml",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\delete.cshtml",
+              "RelativeToolTip": "BOOK  PRO V1\\Views\\Book\\delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T06:41:33.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\edit.cshtml",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Views\\Book\\edit.cshtml",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\edit.cshtml",
+              "RelativeToolTip": "BOOK  PRO V1\\Views\\Book\\edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T06:34:29.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "create.cshtml",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\create.cshtml",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Views\\Book\\create.cshtml",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\create.cshtml",
+              "RelativeToolTip": "BOOK  PRO V1\\Views\\Book\\create.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T05:59:49.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Controllers\\BookController.cs",
+              "RelativeToolTip": "BOOK  PRO V1\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T05:14:52.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "BOOK  PRO V1\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T05:16:58.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Models\\Book.cs",
+              "RelativeToolTip": "BOOK  PRO V1\\Models\\Book.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T05:02:44.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250625054148_seedBookData.cs",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Migrations\\20250625054148_seedBookData.cs",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Migrations\\20250625054148_seedBookData.cs",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Migrations\\20250625054148_seedBookData.cs",
+              "RelativeToolTip": "BOOK  PRO V1\\Migrations\\20250625054148_seedBookData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T05:41:48.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BOOK  PRO V1\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T04:52:19.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BOOK  PRO V1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T05:18:15.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250625050925_addBooksTBlb.cs",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Migrations\\20250625050925_addBooksTBlb.cs",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Migrations\\20250625050925_addBooksTBlb.cs",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Migrations\\20250625050925_addBooksTBlb.cs",
+              "RelativeToolTip": "BOOK  PRO V1\\Migrations\\20250625050925_addBooksTBlb.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T05:09:25.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Program.cs",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\Program.cs",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\Program.cs",
+              "RelativeToolTip": "BOOK  PRO V1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T04:54:05.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BOOK  PRO V1\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sakhi\\source\\repos\\BOOK  PRO V1\\BOOK  PRO V1\\appsettings.Development.json",
+              "RelativeToolTip": "BOOK  PRO V1\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-25T04:43:46.041Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
